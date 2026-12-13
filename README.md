@@ -12,6 +12,18 @@
 
 RetroPac is an original maze arcade game: eat the pellets, dodge the ghosts and power up, across more than 200 levels, with classic, easy and hard modes, two players, CRT effects and controller support. No internet permission and no adverts.
 
+### Game
+
+- **200+ levels:** With intermissions and bonus fruit.
+- **Modes:** Authentic, gentler and faster ghosts.
+- **Two players:** Alternate turns with a friend.
+
+### Make it yours
+
+- **CRT effects:** Scanlines and screen curvature.
+- **Colours and skins:** For the maze, pellets and ghosts.
+- **Sound:** Effects and five music tracks.
+
 ## Download the RetroPac APK
 
 - **Official download:** [torusapps.com/retropac](https://torusapps.com/retropac/), with the app's screens, release notes and privacy X-ray.
