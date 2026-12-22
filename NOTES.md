@@ -1,6 +1,10 @@
-RetroPac 1.0.1, the first release on TorusApps.com.
+RetroPac 1.0.2
 
-- About now has Website, Privacy policy and Email, alongside More apps and Check for updates.
-- A smoother start on Android 12 and later, with no blank flash.
+- Two-player games save both players properly, so one finishing no longer loses the other's game.
+- Starting a new game asks before it replaces a saved one, and Endless always starts at level 201.
+- The board leaves room for the direction pad and Pause on upright and square screens.
+- Sideways menus scroll, and a game controller can move through them and choose.
+- Menu buttons work with screen readers, and sliding your finger off a button cancels the tap.
+- Skin names, scores and messages stay readable on light and dark skins, and reduced motion covers the scenes between levels.
 
-Details and downloads: https://torusapps.com/retropac/
+Installs over the earlier version and keeps everything.
